@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"/>
+  <title>Dashboard • VM Classes</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>Welcome to VM Classes</h2>
+      <button id="logoutBtn" class="btn outline">Logout</button>
+    </div>
+
+    <div class="grid">
+      <!-- Lectures -->
+      <div class="card">
+        <h3 class="section-title">Lectures</h3>
+        <iframe class="video"
+          src="https://www.youtube.com/embed/VIDEO_ID_1"
+          allowfullscreen></iframe>
+
+        <div class="list">
+          <a target="_blank" href="https://www.youtube.com/watch?v=VIDEO_ID_1">Chapter 1 – Basics</a>
+          <a target="_blank" href="https://www.youtube.com/watch?v=VIDEO_ID_2">Chapter 2 – Advanced</a>
+        </div>
+      </div>
+
+      <!-- Notes -->
+      <div class="card">
+        <h3 class="section-title">Notes</h3>
+        <div class="list">
+          <a href="https://example.com/notes1.pdf" target="_blank">Physics Notes – Unit 1</a>
+          <a href="https://example.com/notes2.pdf" target="_blank">Chemistry Notes – Unit 1</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module">
+    import { guard } from "./js/auth.js";
+    guard();
+  </script>
+</body>
+</html>
